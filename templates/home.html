@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+
+{% block title %}Home - Shopping Cart{% endblock %}
+
+{% block content %}
+<div class="text-center">
+    <h1>Welcome to Your Shopping Cart 🛍️</h1>
+    <p class="lead">Easily add, view, and manage your cart items.</p>
+    <br>
+    <a href="{% url 'add_item' %}" class="btn btn-success btn-lg">Add New Item</a>
+    <a href="{% url 'display_items' %}" class="btn btn-primary btn-lg">View Cart</a>
+</div>
+{% endblock %}
